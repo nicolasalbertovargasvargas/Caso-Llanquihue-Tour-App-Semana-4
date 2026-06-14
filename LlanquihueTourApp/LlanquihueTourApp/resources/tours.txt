@@ -1,0 +1,6 @@
+Ruta Gastronomica Frutillar;Frutillar;Gastronomico;25000
+Paseo Lacustre Isla Huar;Calbuco;Lacustre;18000
+Excursion Cultural Llanquihue;Llanquihue;Cultural;15000
+Tour Volcan Osorno;Puerto Varas;Naturaleza;30000
+Ruta de Quesos y Cervezas;Puerto Octay;Gastronomico;22000
+Paseo en Bote Lago Llanquihue;Frutillar;Lacustre;20000
